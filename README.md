@@ -1,0 +1,1 @@
+A portfolio website built with HTML, CSS, Bootstrap, and JavaScript. It highlights projects, skills, and achievements in a clean, responsive, and interactive layout, providing smooth navigation and an engaging showcase across all devices.
